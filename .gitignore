@@ -2,4 +2,4 @@
 *.pyc
 __pycache__/
 .postman/
-postman/git add .gitignore
+postman/
